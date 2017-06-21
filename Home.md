@@ -1,4 +1,4 @@
-Welcome to the AreaPrinter wiki! The AreaPrinter is a tool for creating continual "hiking navigation"-quality maps of an area. It is a plugin for plugin for [QGIS](http://qgis.org/en/site/)
+Welcome to the AreaPrinter wiki! The AreaPrinter is a tool for creating continuous "hiking navigation"-quality maps of an area. It is a plugin for [QGIS](http://qgis.org/en/site/)
 
 installation:
 1. install the latest version of QGIS from plugin from [QGIS](http://qgis.org/)  
