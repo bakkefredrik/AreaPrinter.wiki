@@ -16,7 +16,7 @@ AreaPrinter usage:
 
 
 Note:
-*Only 1:25000 scale maps on A4 paper currently supported. The project CRS must be set to one with 'meter' unit, for example UTM systems.
+*Only A4 dimension currently supported. The project CRS must be set to one with 'meter' unit, for example UTM systems.
 *Developed and tested on QGIS 2.18 / Ubuntugis, but should work on win and mac as well.
 *QGIS's pdf export feature has an issue with stretching the image about 1-2 mm across the A4 (personal experience). Use a pdf printer to circumvent this or verify using a ruler that the distance between grid lines are exactly 1km. 
 
