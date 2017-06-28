@@ -1,7 +1,7 @@
 Welcome to the AreaPrinter wiki! The AreaPrinter is a tool for creating continuous "hiking navigation"-quality maps of an area. It is a plugin for [QGIS](http://qgis.org/en/site/)
 
 installation:
-1. install the latest version of QGIS from plugin from [QGIS](http://qgis.org/)  
+1. install the latest version of QGIS from [QGIS](http://qgis.org/)  
 2. clone the AreaPrinter HEAD and copy it to $HOME/.qgis2/python/plugins/ 
 3. start QGIS. In plugins > Manage and Install > Settings, check "Show Experimental plugins".
 3. under "All" plgins, click "AreaPrinter" and "Install".
